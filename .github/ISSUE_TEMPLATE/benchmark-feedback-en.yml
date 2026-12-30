@@ -1,0 +1,49 @@
+name: "Benchmark feedback (English)"
+description: "Share your GPU, country and measured results voluntarily."
+title: "[Benchmark] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for trying GPU Optimizer! Participation is voluntary. All fields below are optional. Submitted reports and your GitHub username are public. Please omit personal details, serial numbers, private file paths and credentials from text and attachments.
+  - type: input
+    id: country
+    attributes:
+      label: Country (optional)
+      placeholder: "e.g. Germany"
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU model and VRAM
+      placeholder: "e.g. RTX 3070 Ti Laptop, 8 GB"
+  - type: input
+    id: environment
+    attributes:
+      label: Test environment
+      description: GPU Optimizer version, OS, NVIDIA driver, CUDA and application versions, if known.
+      placeholder: "Windows 11, NVIDIA 566.07, CUDA 12.4, R2 v0.2.0"
+  - type: dropdown
+    id: mode
+    attributes:
+      label: GPU Unlock state
+      options:
+        - "Stock NVIDIA driver without external hardware unlock"
+        - "External GPU Unlock active"
+        - "Unknown / not tested"
+  - type: textarea
+    id: results
+    attributes:
+      label: Measured benchmark results
+      description: Include the same workload and units before and after R2, if available. You may attach sanitized benchmark output from Run-Benchmark.cmd or your own tests.
+      placeholder: |
+        Test / workload and matrix size or model:
+        Baseline (stock):
+        GPU Optimizer R2:
+        Speedup (% or ×):
+        Accuracy / correctness:
+        GPU power, temperature and VRAM (optional):
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Additional feedback
+      description: What worked, what failed, or what would you like to improve? Negative results are welcome too.
