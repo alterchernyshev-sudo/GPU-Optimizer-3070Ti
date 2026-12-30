@@ -20,6 +20,12 @@ These are local measurements of specific workloads, using a matched GPU configur
 
 R2's operator selection produced up to 2.63× on the measured INT8 shape without unlock. CUDA graph replay yielded up to 7.21× on the measured neural forward block without unlock. The optional external hardware unlock yielded up to 88.8% higher throughput on measured large tensor GEMM. These are workload-specific results and are not guarantees for other models, GPUs, or entire applications. The detailed report includes all shapes, controls, power and accuracy data, and limitations.
 
+## Share your results
+
+Have you tried GPU Optimizer R2? Share your GPU model, country and measured performance in our voluntary public feedback form. All fields are optional, and negative results are welcome.
+
+[Submit benchmark feedback (English)](https://github.com/alterchernyshev-sudo/GPU-Optimizer-3070Ti/issues/new?template=benchmark-feedback-en.yml) · [Отправить результаты (Русский)](https://github.com/alterchernyshev-sudo/GPU-Optimizer-3070Ti/issues/new?template=benchmark-feedback-ru.yml)
+
 ## Installation and benchmark
 
 Requirements: Windows x64, compatible NVIDIA GPU and stock NVIDIA driver, CUDA Toolkit 12.4 or compatible newer version. Python graph support additionally requires a CUDA-enabled PyTorch installation. The tested GPU is compute capability 8.6; the desktop RTX 3070 Ti is a separate target and has not been measured in this release.
